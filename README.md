@@ -1,0 +1,2 @@
+# jidnysa-deore
+student
